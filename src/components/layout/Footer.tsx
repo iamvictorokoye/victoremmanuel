@@ -62,6 +62,7 @@ export const Footer = () => {
               <Link
                 key={social.label}
                 href={social.href}
+                target="_blank"
                 aria-label={social.label}
                 className="social-link"
               >

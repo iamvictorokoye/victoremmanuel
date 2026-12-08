@@ -186,6 +186,7 @@ export const Hero = () => {
                   <a
                     key={s.label}
                     href={s.href}
+                    target="_blank"
                     className="social-link"
                     aria-label={s.label}
                   >

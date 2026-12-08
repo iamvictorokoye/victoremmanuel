@@ -151,6 +151,7 @@ export const Projects = () => {
                   >
                     <Link
                       href={p.link}
+                      target="_blank"
                       className="w-11 h-11 rounded-full flex items-center justify-center transition-all hover:scale-110"
                       style={{
                         background: "var(--color-foreground)",
@@ -161,6 +162,7 @@ export const Projects = () => {
                     </Link>
                     <Link
                       href={p.github}
+                      target="_blank"
                       className="w-11 h-11 rounded-full flex items-center justify-center transition-all hover:scale-110"
                       style={{
                         background: "var(--color-foreground)",
@@ -256,12 +258,12 @@ export const Projects = () => {
                       </div>
 
                       <div className="flex items-center gap-3">
-                        <Link href={p.link} className="btn-secondary">
+                        <Link href={p.link} target="_blank" className="btn-secondary">
                           Live Demo
                           <ArrowUpRight className="size-4" />
                         </Link>
 
-                        <Link href={p.github} className="social-link size-14">
+                        <Link href={p.github} target="_blank" className="social-link size-14">
                           <Github className="size-6" />
                         </Link>
                       </div>

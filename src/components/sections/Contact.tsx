@@ -288,6 +288,7 @@ export const Contact = () => {
                   <Link
                     key={i}
                     href={item.href}
+                    target="_blank"
                     className="flex items-center gap-4 p-4 rounded-xl transition-colors group"
                     style={{ textDecoration: "none" }}
                     onMouseEnter={(e) =>
@@ -330,6 +331,7 @@ export const Contact = () => {
                   <Link
                     key={s.label}
                     href={s.href}
+                    target="_blank"
                     className="social-link"
                     aria-label={s.label}
                   >
