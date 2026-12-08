@@ -2,15 +2,15 @@ import { Github, Linkedin, MessageCircle, Twitter } from "lucide-react";
 import Link from "next/link";
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com/chivicoko", label: "GitHub" },
+  { icon: Github, href: "https://github.com/iamvictorokoye", label: "GitHub" },
   {
     icon: Linkedin,
-    href: "https://www.linkedin.com/in/codesvictor/",
+    href: "https://www.linkedin.com/in/iamvictorokoye/",
     label: "LinkedIn",
   },
   {
     icon: Twitter,
-    href: "https://twitter.com/codes_victor_/",
+    href: "https://twitter.com/iamvictorokoye/",
     label: "Twitter",
   },
   {

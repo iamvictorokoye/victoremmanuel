@@ -41,15 +41,15 @@ const socialLinks = [
     href: `mailto:victor.c.okoye@gmail.com?subject=${subject}`,
     label: "Email",
   },
-  { icon: Github, href: "https://github.com/chivicoko", label: "GitHub" },
+  { icon: Github, href: "https://github.com/iamvictorokoye", label: "GitHub" },
   {
     icon: Linkedin,
-    href: "https://www.linkedin.com/in/codesvictor/",
+    href: "https://www.linkedin.com/in/iamvictorokoye/",
     label: "LinkedIn",
   },
   {
     icon: Twitter,
-    href: "https://twitter.com/codes_victor_/",
+    href: "https://twitter.com/iamvictorokoye/",
     label: "Twitter",
   },
   {
@@ -158,15 +158,13 @@ export const Hero = () => {
 
               {/* CTAs */}
               <div className="flex flex-wrap gap-2 sm:gap-4 mb-6 sm:mb-12 animate-fade-in animation-delay-300">
-                <Tooltip content="Reach out - I'm always ready to serve">
-                  <button
-                    className="btn-primary px-4 sm:px-6"
-                    onClick={() => router.push("/#contact")}
-                  >
-                    Contact Me{" "}
-                    <ArrowRight className="hidden sm:inline w-4 h-4" />
-                  </button>
-                </Tooltip>
+                <button
+                  className="btn-primary px-4 sm:px-6"
+                  onClick={() => router.push("/#contact")}
+                >
+                  Contact Me{" "}
+                  <ArrowRight className="hidden sm:inline w-4 h-4" />
+                </button>
 
                 <Tooltip content="Click to view CV in a new tab">
                   <button

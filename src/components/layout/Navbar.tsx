@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { Tooltip } from "../ui/Tooltip";
 import { useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 
@@ -93,17 +92,12 @@ export const Navbar = () => {
         </div>
 
         {/* CTA */}
-        <Tooltip
-          content="Reach out - I'm always ready to serve"
-          position="bottom"
-        >
           <button
             className="hidden md:flex btn-primary text-sm py-2.5 px-5"
             onClick={() => router.push("/#contact")}
           >
             Contact Me
           </button>
-        </Tooltip>
 
         {/* Mobile toggle */}
         <button
