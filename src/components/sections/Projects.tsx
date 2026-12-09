@@ -7,7 +7,7 @@ import Link from "next/link";
 
 const projects = [
   {
-    title: "Forge",
+    title: "VXPRESS",
     description:
       "A premium men's bodywear e-commerce platform with secure authentication, real-time cart and checkout, and integrated payments — built for a fast, polished shopping experience.",
     image: "/projects/project1.png",
@@ -19,8 +19,8 @@ const projects = [
       "Stripe",
       "EmailJS",
     ],
-    link: "https://forge-olive-three.vercel.app/",
-    github: "https://github.com/iamvictorokoye/forge",
+    link: "https://vxpress.vercel.app/",
+    github: "https://github.com/iamvictorokoye/vxpress",
   },
   {
     title: "NovaBrief",
