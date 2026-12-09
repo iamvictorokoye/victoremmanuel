@@ -87,7 +87,7 @@ export const Contact = () => {
           email: formData.email,
           message: formData.message,
           username: formData.name,
-          subject: `VictorEmmanuel Portfolio: From ${formData.name}`,
+          subject: `Potential Client`,
         },
         publicKey,
       );
