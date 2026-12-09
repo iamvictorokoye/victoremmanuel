@@ -224,7 +224,7 @@ export const Hero = () => {
                   }}
                 >
                   <Image
-                    src="/victorImage.jpeg"
+                    src="/victorImage2.jpeg"
                     alt="Photo of Victor Okoye"
                     width={420}
                     height={420}
